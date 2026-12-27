@@ -12,3 +12,4 @@ All projects MITNC.
 ## Badges｜徽章
 
 [![Claude Code 101｜Anthropic Academy 完成徽章](https://img.shields.io/badge/Claude_Code_101-Anthropic_Academy_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-D97757?logo=anthropic&logoColor=white)](https://academy.claude.com/badges/3f6f838f-8907-4b4f-a3fe-0489160f939b)
+[![Build an MCP server｜Anthropic Academy 完成徽章](https://img.shields.io/badge/Build_an_MCP_server-Anthropic_Academy_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-D97757?logo=anthropic&logoColor=white)](https://academy.claude.com/badges/f88ec0fa-61aa-4ae0-9d27-65b069ad12ad)
