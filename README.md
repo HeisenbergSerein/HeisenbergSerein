@@ -9,6 +9,6 @@ Android / HyperOS tools · zero resident · zero autostart · extreme power savi
 - MindCycle脑回路 https://github.com/HeisenbergSerein/mindcycle
 All projects MITNC.
 
-## Badges
+## Badges｜徽章
 
-[![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-Anthropic_Academy-D97757?logo=anthropic&logoColor=white)](https://academy.claude.com/badges/3f6f838f-8907-4b4f-a3fe-0489160f939b)
+[![Claude Code 101｜Anthropic Academy 完成徽章](https://img.shields.io/badge/Claude_Code_101-Anthropic_Academy_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-D97757?logo=anthropic&logoColor=white)](https://academy.claude.com/badges/3f6f838f-8907-4b4f-a3fe-0489160f939b)
