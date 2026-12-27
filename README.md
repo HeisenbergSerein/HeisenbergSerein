@@ -13,6 +13,7 @@ All projects MITNC.
 ## Badges｜徽章
 
 
+[![Introduction to Food and Health｜Stanford Center for Continuing Medical Education 完成徽章](https://img.shields.io/badge/Introduction_to_Food_and_Health-Stanford_Center_for_Continuing_Medical_Education_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-8C1515)](https://digitalmedic.stanford.edu/introduction-food-and-health)
 [![Getting started with Google AI Studio, Gemini AI and NodeJS｜Google Developers 完成徽章](https://img.shields.io/badge/Getting_started_with_Google_AI_Studio%2C_Gemini_AI_and_NodeJS-Google_Developers_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-4285F4?logo=googlegemini&logoColor=white)](https://me.developers.google.com/u/104462134892589956156)
 [![Gemini Certified Student (K12)｜Google for Education 完成徽章](https://img.shields.io/badge/Gemini_Certified_Student_%28K12%29-Google_for_Education_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-4285F4?logo=googlegemini&logoColor=white)](https://edu.exceedlms.com/student/path/1817885)
 [![Get Started with Codex｜OpenAI Academy 完成徽章](https://img.shields.io/badge/Get_Started_with_Codex-OpenAI_Academy_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-000000?logo=openai&logoColor=white)](https://oaiacademy.credential.net/7ff2d257-2303-4a41-9b4f-42af461e5bb4)
