@@ -12,6 +12,8 @@ All projects MITNC.
 
 ## Badges｜徽章
 
+Gemini Certified University Student｜Google for Education
+
 
 ![Introduction to Food and Health｜Stanford Center for Continuing Medical Education 完成徽章](https://img.shields.io/badge/Introduction_to_Food_and_Health-Stanford_Center_for_Continuing_Medical_Education_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-8C1515)
 ![Nutrition Series: Micronutrients and Diet｜Stanford Center for Continuing Medical Education 完成徽章](https://img.shields.io/badge/Nutrition_Series%3A_Micronutrients_and_Diet-Stanford_Center_for_Continuing_Medical_Education_%E5%AE%8C%E6%88%90%E5%BE%BD%E7%AB%A0-8C1515)
